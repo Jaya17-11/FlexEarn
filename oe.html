@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FlexEarn — Find Short-Term Jobs & Get Paid</title>
+  <meta name="description" content="FlexEarn connects gig workers with verified short-term jobs through AI-powered matching and secure payments." />
+
+  <!-- Tailwind via CDN (for quick prototyping) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* Small custom styles */
+    .gradient-hero { background: linear-gradient(90deg,#0ea5a4 0%, #06b6d4 100%); }
+  </style>
+</head>
+<body class="antialiased text-gray-800 bg-gray-50">
+
+  <!-- NAV -->
+  <header class="bg-white shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-md bg-teal-500 text-white flex items-center justify-center font-semibold">FE</div>
+        <div>
+          <a href="#" class="text-lg font-bold">FlexEarn</a>
+          <div class="text-xs text-gray-500">Find work. Get paid. Grow skills.</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6 items-center text-sm">
+        <a href="#how" class="hover:text-teal-600">How it works</a>
+        <a href="#features" class="hover:text-teal-600">Features</a>
+        <a href="#testimonials" class="hover:text-teal-600">Testimonials</a>
+        <a href="#contact" class="hover:text-teal-600">Contact</a>
+        <button id="downloadBtn" class="ml-4 bg-teal-500 text-white px-4 py-2 rounded-md hover:opacity-95">Download App</button>
+      </nav>
+      <div class="md:hidden">
+        <button id="mobileMenuBtn" class="p-2 rounded-md border">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="gradient-hero text-white">
+    <div class="max-w-6xl mx-auto px-6 py-16 flex flex-col lg:flex-row items-center gap-10">
+      <div class="w-full lg:w-1/2">
+        <h1 class="text-3xl md:text-4xl font-extrabold leading-tight">Make your free time pay.</h1>
+        <p class="mt-4 text-lg opacity-90">FlexEarn connects you with verified short-term jobs near you — event work, deliveries, tasks — matched by AI to fit your skills and schedule. Secure payments, transparent gigs, zero hassle.</p>
+
+        <div class="mt-6 flex gap-3">
+          <a href="#signup" class="inline-block bg-white text-teal-600 px-5 py-3 rounded-md font-medium">Join Now</a>
+          <a href="#how" class="inline-block border border-white px-5 py-3 rounded-md">How it works</a>
+        </div>
+
+        <ul class="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-2 text-sm opacity-90">
+          <li>🔒 Secure & timely payments</li>
+          <li>⚡ Instant job matches</li>
+          <li>🧾 Build your work profile</li>
+        </ul>
+      </div>
+
+      <div class="w-full lg:w-1/2">
+        <!-- Placeholder for video or hero image -->
+        <div class="bg-white rounded-2xl p-4 shadow-lg">
+          <div class="aspect-w-16 aspect-h-9 bg-gray-200 rounded-lg overflow-hidden flex items-center justify-center">
+            <!-- Replace src with your video or embed -->
+            <img src="https://images.unsplash.com/photo-1520210495157-5f7aa0b3b3c6?auto=format&fit=crop&w=1024&q=60" alt="Hero" class="object-cover w-full h-full" />
+          </div>
+          <div class="mt-3 text-sm text-gray-600">Watch a 45–60s pitch video</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="max-w-6xl mx-auto px-6 py-12">
+    <h2 class="text-2xl font-bold">Why FlexEarn?</h2>
+    <p class="mt-2 text-gray-600">Everything gig workers need to earn reliably and build trust with providers.</p>
+
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 bg-white rounded-lg shadow-sm">
+        <h3 class="font-semibold">AI Job Matching</h3>
+        <p class="mt-2 text-sm text-gray-600">Smart matching that surfaces jobs fitting your skills, experience and availability.</p>
+      </div>
+
+      <div class="p-6 bg-white rounded-lg shadow-sm">
+        <h3 class="font-semibold">Verified Providers</h3>
+        <p class="mt-2 text-sm text-gray-600">Work with trusted local businesses and event organisers who pass our verification checks.</p>
+      </div>
+
+      <div class="p-6 bg-white rounded-lg shadow-sm">
+        <h3 class="font-semibold">Secure Payments</h3>
+        <p class="mt-2 text-sm text-gray-600">Get paid quickly and securely through in-app escrow and automated payouts.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section id="how" class="bg-white border-t">
+    <div class="max-w-6xl mx-auto px-6 py-12">
+      <h2 class="text-2xl font-bold">How it works</h2>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-6">
+          <div class="text-teal-500 font-bold text-xl">1</div>
+          <h4 class="font-semibold mt-2">Sign up</h4>
+          <p class="text-sm text-gray-600 mt-1">Create your profile, list skills and availability.</p>
+        </div>
+
+        <div class="p-6">
+          <div class="text-teal-500 font-bold text-xl">2</div>
+          <h4 class="font-semibold mt-2">Get matches</h4>
+          <p class="text-sm text-gray-600 mt-1">AI suggests nearby jobs that suit you — accept the ones you like.</p>
+        </div>
+
+        <div class="p-6">
+          <div class="text-teal-500 font-bold text-xl">3</div>
+          <h4 class="font-semibold mt-2">Work & get paid</h4>
+          <p class="text-sm text-gray-600 mt-1">Complete the job, mark it done, and receive secure, on-time payments.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIGNUP SECTION -->
+  <section id="signup" class="max-w-4xl mx-auto px-6 py-12">
+    <div class="bg-gradient-to-r from-teal-50 to-white p-8 rounded-lg shadow-sm">
+      <div class="flex flex-col md:flex-row items-center gap-6">
+        <div class="flex-1">
+          <h3 class="text-xl font-bold">Ready to start earning?</h3>
+          <p class="text-gray-600 mt-2">Join thousands of gig workers who use FlexEarn to fill their free time with paying work.</p>
+        </div>
+
+        <form id="leadForm" class="w-full md:w-1/2 flex gap-2" onsubmit="return false;">
+          <input id="emailInput" type="email" placeholder="Enter your phone or email" required class="flex-1 px-4 py-3 rounded-md border" />
+          <button id="joinBtn" class="px-4 py-3 bg-teal-500 text-white rounded-md">Join</button>
+        </form>
+      </div>
+      <div id="leadMsg" class="mt-3 text-sm text-green-600 hidden">Thanks — we’ll send you the download link shortly.</div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="max-w-6xl mx-auto px-6 py-12">
+    <h2 class="text-2xl font-bold">What gig workers say</h2>
+    <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="p-6 bg-white rounded-lg shadow-sm">
+        <p class="text-gray-700">“I started picking up event shifts and the payments are always on time. FlexEarn made it simple.”</p>
+        <div class="mt-4 font-semibold">— Suresh, Mumbai</div>
+      </div>
+      <div class="p-6 bg-white rounded-lg shadow-sm">
+        <p class="text-gray-700">“Great app for filling gaps in my schedule. Matching is fast and reliable.”</p>
+        <div class="mt-4 font-semibold">— Asha, Pune</div>
+      </div>
+      <div class="p-6 bg-white rounded-lg shadow-sm">
+        <p class="text-gray-700">“Payment protection saved me time chasing payments — truly helpful!”</p>
+        <div class="mt-4 font-semibold">— Rahim, Bangalore</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / FOOTER -->
+  <footer id="contact" class="bg-white border-t mt-8">
+    <div class="max-w-6xl mx-auto px-6 py-10 grid md:grid-cols-3 gap-6">
+      <div>
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-md bg-teal-500 text-white flex items-center justify-center font-semibold">FE</div>
+          <div>
+            <div class="font-bold">FlexEarn</div>
+            <div class="text-sm text-gray-500">Find work. Get paid. Grow skills.</div>
+          </div>
+        </div>
+        <p class="text-sm text-gray-600 mt-4">Email: <a href="mailto:contact@flexearn.in" class="text-teal-500">contact@flexearn.in</a></p>
+      </div>
+
+      <div>
+        <h4 class="font-semibold">Quick Links</h4>
+        <ul class="mt-3 text-sm text-gray-600">
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#signup">Join</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-semibold">Follow us</h4>
+        <div class="mt-3 flex gap-3 text-sm">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="WhatsApp">WhatsApp</a>
+        </div>
+      </div>
+
+    </div>
+    <div class="text-center text-xs text-gray-400 py-4">© 2025 FlexEarn. All rights reserved.</div>
+  </footer>
+
+  <!-- Mobile menu (simple) -->
+  <div id="mobileMenu" class="fixed inset-0 bg-black bg-opacity-50 hidden">
+    <div class="bg-white p-6 rounded-lg w-64 absolute top-16 right-6">
+      <button id="closeMobile" class="mb-4">Close</button>
+      <nav class="flex flex-col gap-3">
+        <a href="#how">How it works</a>
+        <a href="#features">Features</a>
+        <a href="#testimonials">Testimonials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </div>
+
+  <script>
+    // Basic interactivity (no backend)
+    const mobileBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const closeMobile = document.getElementById('closeMobile');
+    mobileBtn?.addEventListener('click', () => mobileMenu.classList.remove('hidden'));
+    closeMobile?.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+
+    const leadForm = document.getElementById('leadForm');
+    const emailInput = document.getElementById('emailInput');
+    const leadMsg = document.getElementById('leadMsg');
+    const joinBtn = document.getElementById('joinBtn');
+
+    joinBtn?.addEventListener('click', () => {
+      const val = emailInput.value.trim();
+      if(!val){
+        alert('Please enter a phone number or email');
+        return;
+      }
+      // Simulate success — replace with real API integration
+      leadMsg.classList.remove('hidden');
+      setTimeout(() => leadMsg.classList.add('hidden'), 5000);
+      emailInput.value = '';
+    });
+
+    // Download CTA (simulate)
+    document.getElementById('downloadBtn')?.addEventListener('click', () => {
+      alert('This is a demo. To enable app downloads, link to your store pages or provide an APK.');
+    });
+
+  </script>
+
+  <!--
+    Instructions for use:
+    1) Save this file as `index.html` and upload to any static host (Netlify, Vercel, GitHub Pages, Firebase Hosting) for quick deployment.
+    2) Replace placeholder images and the hero video with your actual assets.
+    3) Integrate a backend or no-code form (e.g., Formspree, Zapier, Make) to capture leads and signups.
+    4) Replace the simulated download button with links to your Google Play / App Store pages.
+
+    Want me to: 
+      • Turn this into a multi-page React app? 
+      • Create production-ready assets (logo, icons, screenshots)? 
+      • Wire the form to a real backend or to Google Play/App Store links?
+    Tell me which option and I’ll prepare the next steps.
+  -->
+
+</body>
+</html>
